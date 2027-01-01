@@ -1,0 +1,9 @@
+.env*
+node_modules/
+.npmrc
+*.key
+*.pem
+test/
+*.log
+credentials*
+secrets*
