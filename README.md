@@ -1,5 +1,7 @@
 # Fieldnotes | Blog Platform
 
+**Live demo:** [Open the deployed application](https://mittu-thiranex-folio.vercel.app/)
+
 Fieldnotes is an editorial platform with public stories, category and text search, author editing and reader comments.
 
 ## Start locally
